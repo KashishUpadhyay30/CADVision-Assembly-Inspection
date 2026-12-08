@@ -1,5 +1,12 @@
 # VizInspect — CAD-guided industrial assembly inspection
 
+## Live Demo
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cadvision-inspector.streamlit.app)
+
+Try the interactive application:
+https://cadvision-inspector.streamlit.app
+
 ## Problem statement 1
 Detect present and absent components in the supplied real images and visualize their expected CAD regions. This implementation uses the supplied CAD render (FG_00.png), red-channel stencil mask, JSON mapping and complete-looking real photo (BG_00.png) as an additional reference. No trained model or GPU is needed. The reference is assumed to be a correctly assembled baseline, not independently certified.
 
