@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/
+results/
+results_case2/
+*.zip
+*.pdf
+.streamlit/secrets.toml
